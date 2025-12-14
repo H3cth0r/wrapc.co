@@ -1,7 +1,7 @@
 { pkgs ? import <nixpkgs> {} }:
 
 let
-  python = pkgs.python310;
+  python = pkgs.python311;
   pythonPackages = python.pkgs;
 
 in pkgs.mkShell {
